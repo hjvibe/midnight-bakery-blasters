@@ -167,6 +167,17 @@
       transform: translateY(1px);
     }
 
+    .version-label {
+      position: absolute;
+      right: 16px;
+      bottom: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: rgba(255, 244, 223, 0.62);
+      pointer-events: none;
+    }
+
     .mobile-guard {
       display: none;
       max-width: 360px;
@@ -219,6 +230,7 @@
           <p class="controls-copy">Aim with mouse · Click to zap rogue pastries.</p>
           <button class="restart-btn" id="startBtn" type="button">Start</button>
         </div>
+        <span class="version-label">v1.1</span>
       </div>
 
       <div class="overlay" id="endOverlay" role="dialog" aria-modal="true" aria-labelledby="endTitle">
